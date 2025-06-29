@@ -1,0 +1,19 @@
+@font-face {
+  font-family: POP;
+  src: url('./assets/Poppins-Regular.woff2');
+}
+@font-face {
+  font-family: bebas;
+  src: url('./assets/BebasNeue-Regular.woff2');
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+  background-color: black;
+  color: white;
+  font-family: POP;
+}

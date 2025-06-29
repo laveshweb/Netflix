@@ -1,0 +1,112 @@
+.hero{
+    position: relative;
+    margin-bottom: 20px;
+
+}
+.banner{
+    width: 100%;
+    mask-image: linear-gradient(to right, transparent, black 75%);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 75%);
+    height: 100vh;
+    object-fit: cover;
+    /* flex-wrap: wrap; */
+  
+}
+.heroc{
+    position: absolute;
+    width: 100%;
+    padding-left: 6%;
+    bottom: 10%;
+}
+.capimg{
+    width: 90%;
+    max-width: 420px;
+    margin-bottom: 100px;
+
+}
+.heroc p{
+max-width: 700px;
+font-size: 17px;
+margin-bottom: 20px;
+}
+.herobtn{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 50px;
+
+}
+.herobtn .btn img{
+    width: 23px;
+}
+.herobtn .btn{
+    border: 0;
+    outline: 0;
+    padding: 8px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn{
+    transition: color 0.5s ease-in, background-color 0.5s ease-in, filter 0.5s ease-in ;
+}
+.btn:hover{
+    background-color: red;
+    color: #fff;
+    transform: translateY(-1px);
+}   
+.btn:hover  img{
+    filter: brightness(0) invert(1);
+    }
+
+.herobtn .darkbtn{
+    color: #fff;
+    background: #6d6d6eb3;
+}
+/* .herobtn .darkbtn img{
+    width: 28px;
+} */
+.herobtn .darkbtn:hover{
+    background-color: white;
+    color: red;
+}
+.darkbtn:hover img{
+    filter: brightness(0) saturate(100%) invert(16%) sepia(100%) saturate(7482%) hue-rotate(0deg) brightness(100%) contrast(110%);
+}
+.mcard{
+    gap: 150px;
+}
+.mcards{
+ margin-bottom: 40px;
+}
+@media (max-width : 1024px) {
+  .herobtn{
+    margin-top: 30px;
+
+  }
+
+    
+}
+@media (max-width : 800px){
+    .heroc{
+        padding-left: 4%;
+    }
+    .heroc img{
+        margin-bottom: 10px;
+        width: 40%;
+    }
+    .heroc p{
+font-size: 12px;
+margin-bottom: 10px;
+    }
+    .btn img{
+        width: 20px;
+
+    }
+    
+}
+

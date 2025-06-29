@@ -1,0 +1,159 @@
+.login{
+    height: 100vh;
+    background-image: linear-gradient(#0000007e, #0000007e), url('../../assets/background_banner.jpg');
+    padding: 20px 8%;
+}
+.LL{
+    width: 150px;
+
+}
+.LF{
+    width: 100%;
+    max-width: 425px;
+    background: rgba(0,0,0,0.65);
+    border-radius: 20px;
+    padding: 33px;
+
+    
+ margin: auto;
+    
+}
+.LF h1{
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: red;
+}
+.LF form input{
+    width: 100%;
+    height: 43px;
+  background: #333;
+  color: white;
+  margin: 12px;
+  border: 0;
+  outline: 0;
+  border-radius: 4px;
+  padding: 16px 15px;
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: -5px;
+}
+.LF form input::placeholder{
+    font-size: 18px;
+    font-weight: 500;
+}
+.LF button{
+    width: 100%;
+ border: 0;
+ outline: 0;
+ padding: 12px;
+ background: #e50914;
+ border-radius: 4px;
+ font-size: 16px;
+ font-weight: 500;
+ margin-top: 10px;
+ cursor: pointer;
+ margin-left: -2px;
+ transition: all .5s ease-in-out;
+color: #fff;
+    
+} 
+.LF button:hover{
+    background-color: #ff1c1c;
+    transform: scale(1.01);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  
+}
+.FH{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #b3b3b3;
+    font-size: 13px;
+    margin-left: -11px;
+}
+.FH p{
+    margin-right: 4px;
+}
+.rem{
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    margin-top: 0.5px;
+ 
+}
+  
+.rem label{
+    margin-top: -1.5px;
+    margin-right: 100px;
+}
+.rem .check{
+    width: 18px;
+    height: 18px;
+}
+.FS{
+    margin-top: 20px;
+    color: #737373;
+}
+.FS span{
+    margin-left: 6px;
+    color: #fff;
+    font-weight: 400;
+    cursor: pointer;
+}
+.FS span:hover{
+color: #ff1c1c;
+}
+.lspinner{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+justify-content: center;
+}
+.lspinner img{
+    width: 60px;
+  
+}
+
+@media  (min-width: 200px) and (max-width: 1000px){
+    .LF{
+        margin-top: 70px;
+    }
+}
+@media  (min-width: 1000px) and (max-width: 2000px){
+     .LF{
+        margin-top: 50px;
+    }
+}
+@media  (max-width: 500px) {
+.login{
+        padding: 24px 1%;
+} 
+.LL{
+   margin-left: 6rem;
+}
+.LF{
+
+    background: rgba(0,0,0,0.65);
+    max-width: 400px;
+}
+.LF h1{
+        font-size: 30px;
+}
+.LF form input{
+        height: 40px;
+}
+.LF button{
+     padding: 11px;
+}
+.FH{
+
+  font-size: 10px;
+  display: flex;
+  align-items: end;
+}
+.FH p{
+    margin-bottom: 15px;
+}
+}
